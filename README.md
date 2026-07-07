@@ -1,5 +1,3 @@
-# README for profile
-
 ![Header](header.svg)
 
 ![About](about.svg)

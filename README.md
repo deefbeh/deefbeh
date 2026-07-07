@@ -1,11 +1,11 @@
 # README for profile
 
-![About](about.svg)
+![Header](header.svg)
 
-![Footer](footer.svg)
+![About](about.svg)
 
 ![GitHub statistics](gh-stats.svg)
 
-![Header](header.svg)
-
 ![Skills](skills.svg)
+
+![Footer](footer.svg)
